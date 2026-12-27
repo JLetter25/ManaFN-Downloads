@@ -1,0 +1,16 @@
+name: Idea
+description: Something that would make the game better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+      description: A sentence or two is enough. A picture or a sketch helps, too.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: When did you miss it?
+      description: What happened in the game when you thought of it?
