@@ -1,0 +1,22 @@
+name: Something went wrong
+description: A card, a rule or something on the screen does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Name the cards, and say what you expected instead. You can drop screenshots in here.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      description: It is in the main menu.
+      placeholder: 0.20.0
+  - type: textarea
+    id: log
+    attributes:
+      label: The report or the log of the game
+      description: In the game, R (Report a Problem) makes a file that you can drop in here. It helps most, because with it the game can be played again. Save Log on the results screen makes a shorter one. Everybody can read what you post, also the names of the players in it.
